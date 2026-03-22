@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reddi Nitin | Portfolio</title>
+    <meta name="description" content="Portfolio of Reddi Nitin - Software Engineer and Data Analyst.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">RN<span>.</span></a>
+            <div class="menu-btn" id="menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education & Training</a></li>
+                <li><a href="#certifications" class="nav-link">Certifications</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="hero-content">
+                <div class="hero-text fade-in-up">
+                    <p class="greeting">Hello, I'm</p>
+                    <h1 class="name" style="margin-bottom: 0.5rem;">Reddi <span class="gradient-text">Nitin</span></h1>
+                    <div style="margin-bottom: 1.5rem;">
+                        <span class="badge" style="background: linear-gradient(135deg, #f59e0b, #d97706); font-size: 0.95rem; padding: 0.4rem 1rem; box-shadow: 0 4px 10px rgba(245, 158, 11, 0.3);">Cloud Computing</span>
+                    </div>
+                    <h2 class="typing-text">Software Engineer & Data Enthusiast</h2>
+                    <p class="bio">Passionate about building efficient web applications and uncovering insights from data. Constantly learning and exploring new technologies like Cloud, Containers, and Data Analytics.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.linkedin.com/in/reddiNitin" target="_blank" aria-label="LinkedIn" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="https://github.com/nitinreddi" target="_blank" aria-label="GitHub" class="social-icon"><i class="fab fa-github"></i></a>
+                        <a href="mailto:nitin.reddi666@gmail.com" aria-label="Email" class="social-icon"><i class="fas fa-envelope"></i></a>
+                        <a href="tel:+916281964186" aria-label="Phone" class="social-icon"><i class="fas fa-phone-alt"></i></a>
+                    </div>
+                    
+                    <div class="hero-cta">
+                        <a href="#projects" class="btn btn-primary">View Projects</a>
+                        <a href="#skills" class="btn btn-secondary">My Skills</a>
+                    </div>
+                </div>
+                
+                <div class="hero-image fade-in-up" style="transition-delay: 0.2s">
+                    <img src="profile.png" alt="Reddi Nitin">
+                </div>
+            </div>
+            <a href="#skills" class="scroll-down-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <div class="container fade-in-up">
+                <div class="section-title">
+                    <h2>My <span class="gradient-text">Skills</span></h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-category glass-card slide-up" style="--delay: 0.1s">
+                        <div class="category-header">
+                            <i class="fas fa-code"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>C</li>
+                            <li>C++</li>
+                            <li>Java</li>
+                            <li>Python</li>
+                            <li>JavaScript</li>
+                            <li>SQL</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Frameworks -->
+                    <div class="skill-category glass-card slide-up" style="--delay: 0.2s">
+                        <div class="category-header">
+                            <i class="fas fa-layer-group"></i>
+                            <h3>Frameworks</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>Bootstrap</li>
+                            <li>Django</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Tools / Platforms -->
+                    <div class="skill-category glass-card slide-up" style="--delay: 0.3s">
+                        <div class="category-header">
+                            <i class="fas fa-tools"></i>
+                            <h3>Tools & Platforms</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>MySQL</li>
+                            <li>VS Code</li>
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>Docker</li>
+                            <li>AWS</li>
+                            <li>Kubernetes</li>
+                            <li>Tableau</li>
+                            <li>Excel</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Soft Skills -->
+                    <div class="skill-category glass-card slide-up" style="--delay: 0.4s">
+                        <div class="category-header">
+                            <i class="fas fa-users"></i>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <ul class="skill-tags">
+                            <li>Leadership</li>
+                            <li>Problem Solving</li>
+                            <li>Adaptability</li>
+                            <li>Time Management</li>
+                            <li>Project Management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container fade-in-up">
+                <div class="section-title">
+                    <h2>Featured <span class="gradient-text">Projects</span></h2>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="project-timeline">
+                    <!-- Project 1 -->
+                    <div class="project-item glass-card reveal-left">
+                        <div class="project-date">Feb '26</div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Student Management System</h3>
+                                <a href="https://github.com/nitinreddi" target="_blank" class="project-link" title="View Source"><i class="fab fa-github"></i></a>
+                            </div>
+                            <ul class="project-features">
+                                <li><i class="fas fa-check-circle"></i> Developed a web-based student management system using Python Django framework.</li>
+                                <li><i class="fas fa-check-circle"></i> Designed robust database models mapping students, courses, and enrollments.</li>
+                                <li><i class="fas fa-check-circle"></i> Implemented full CRUD operations to easily add, update, delete, and view student records.</li>
+                                <li><i class="fas fa-check-circle"></i> Built user-friendly visual interfaces leveraging HTML templates and CSS styling.</li>
+                                <li><i class="fas fa-check-circle"></i> Integrated secure backend logic with the database for safe data handling.</li>
+                            </ul>
+                            <div class="tech-stack-mini">
+                                <span>Django</span> <span>Python</span> <span>HTML/CSS</span> <span>SQL</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-item glass-card reveal-right">
+                        <div class="project-date">Jul '25</div>
+                        <div class="project-content">
+                            <div class="project-header">
+                                <h3>Employment Salary Analysis</h3>
+                                <a href="https://github.com/nitinreddi" target="_blank" class="project-link" title="View Source"><i class="fab fa-github"></i></a>
+                            </div>
+                            <ul class="project-features">
+                                <li><i class="fas fa-check-circle"></i> Cleaned datasets and handled missing values using Python and Excel techniques.</li>
+                                <li><i class="fas fa-check-circle"></i> Performed advanced exploratory data analysis (EDA) to uncover prevailing salary trends.</li>
+                                <li><i class="fas fa-check-circle"></i> Analyzed complex department-wise compensation leveraging Pivot Tables.</li>
+                                <li><i class="fas fa-check-circle"></i> Evaluated and visualized gender-based salary distributions using interactive charts.</li>
+                            </ul>
+                            <div class="tech-stack-mini">
+                                <span>Python</span> <span>Excel</span> <span>EDA</span> <span>Data Visualization</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education & Training Section -->
+        <section id="education" class="education section">
+            <div class="container fade-in-up">
+                <div class="section-title">
+                    <h2>Education & <span class="gradient-text">Training</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="two-column-layout">
+                    <!-- Education -->
+                    <div class="column">
+                        <h3 class="column-title"><i class="fas fa-graduation-cap"></i> Academic Background</h3>
+                        <div class="timeline">
+                            <div class="timeline-item reveal-left">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Since Aug '23</div>
+                                <div class="timeline-content glass-card p-sm">
+                                    <h4>Bachelor of Technology - Computer Science and Engineering</h4>
+                                    <h5>Lovely Professional University | Phagwara, Punjab</h5>
+                                    <p class="highlight">CGPA: 6.57</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item reveal-left" style="transition-delay: 0.1s">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Jun '21 – May '23</div>
+                                <div class="timeline-content glass-card p-sm">
+                                    <h4>Intermediate</h4>
+                                    <h5>Sri Chaitanya Junior College | Vishakhapatnam, Andhra Pradesh</h5>
+                                    <p class="highlight">Percentage: 88.3%</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item reveal-left" style="transition-delay: 0.2s">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Jun '20 – Apr '21</div>
+                                <div class="timeline-content glass-card p-sm">
+                                    <h4>Matriculation</h4>
+                                    <h5>ST CLARET EM High School | Srikakulam, Andhra Pradesh</h5>
+                                    <p class="highlight">Percentage: 95%</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Training -->
+                    <div class="column">
+                        <h3 class="column-title"><i class="fas fa-laptop-code"></i> Professional Training</h3>
+                        <div class="timeline">
+                            <div class="timeline-item reveal-right">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">Jul '25</div>
+                                <div class="timeline-content glass-card p-sm">
+                                    <h4>Data Analytics Essentials</h4>
+                                    <div class="badge-container">
+                                        <span class="badge">Certificate</span>
+                                    </div>
+                                    <p class="training-desc">Acquired hands-on experience in data analytics utilizing Python for programming, SQL for database management, and Power BI & Tableau for dashboard development. Excel was used for data preprocessing and summarization.</p>
+                                    <div class="tech-stack-mini">
+                                        <span>SQL</span> <span>Python</span> <span>Power BI</span> <span>Tableau</span> <span>Excel</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements Section -->
+        <section id="certifications" class="certifications section">
+            <div class="container fade-in-up">
+                <div class="section-title">
+                    <h2>Certifications & <span class="gradient-text">Achievements</span></h2>
+                    <div class="underline"></div>
+                </div>
+
+                <div class="two-column-layout">
+                    <!-- Certifications -->
+                    <div class="column">
+                        <h3 class="column-title"><i class="fas fa-certificate"></i> Certifications</h3>
+                        <div class="cert-grid">
+                            <div class="cert-item glass-card zoom-in">
+                                <div class="cert-icon"><i class="fas fa-shield-alt"></i></div>
+                                <div class="cert-info">
+                                    <h4>Privacy and Security in Online Social Media</h4>
+                                    <p>NPTEL | May '25</p>
+                                </div>
+                            </div>
+                            <div class="cert-item glass-card zoom-in" style="transition-delay: 0.1s">
+                                <div class="cert-icon"><i class="fas fa-bullhorn"></i></div>
+                                <div class="cert-info">
+                                    <h4>Digital Marketing Training</h4>
+                                    <p>Infosys | Sep '24</p>
+                                </div>
+                            </div>
+                            <div class="cert-item glass-card zoom-in" style="transition-delay: 0.2s">
+                                <div class="cert-icon"><i class="fab fa-cuttlefish"></i></div>
+                                <div class="cert-info">
+                                    <h4>Mastering C</h4>
+                                    <p>CSE Pathashala | Mar '24</p>
+                                </div>
+                            </div>
+                            <div class="cert-item glass-card zoom-in" style="transition-delay: 0.3s">
+                                <div class="cert-icon"><i class="fas fa-laptop"></i></div>
+                                <div class="cert-info">
+                                    <h4>Responsive Web Design</h4>
+                                    <p>FreeCodeCamp | Oct '23</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Achievements -->
+                    <div class="column">
+                        <h3 class="column-title"><i class="fas fa-trophy"></i> Achievements</h3>
+                        <div class="achievement-card glass-card reveal-up">
+                            <div class="achievement-header">
+                                <div class="trophy-icon"><i class="fas fa-award"></i></div>
+                                <div>
+                                    <h4>Build A Thon Hackathon</h4>
+                                    <span class="achievement-date">Apr '24</span>
+                                </div>
+                            </div>
+                            <p class="achievement-desc">Awarded a certificate for diligently attending and contributing to Build a thon Hackathon, North India's largest Cyber Security Conference. Organized by iGen Community in collaboration with LPU's School of Computer Science & Engineering, supported by Quick Heal, CompTIA, and other partners.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">RN<span>.</span></div>
+            <div class="footer-social">
+                <a href="https://www.linkedin.com/in/reddiNitin" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://github.com/nitinreddi" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="mailto:nitin.reddi666@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
+            </div>
+            <div class="footer-text">
+                <p>&copy; 2024 Reddi Nitin. All rights reserved.</p>
+                <p class="built-with">Built with HTML, CSS & JavaScript</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
